@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "ScamShield",
+  "version": "1.0.0",
+  "description": "AI-powered fake internship and job scam detector using heuristics, DNS checks, and Gemini.",
+  "action": {
+    "default_popup": "detector-popup.html",
+    "default_title": "ScamShield"
+  },
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["https://*/*", "http://*/*"],
+  "background": {
+    "service_worker": "scam-analyzer.js"
+  }
+}
